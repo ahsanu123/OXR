@@ -1,0 +1,13 @@
+[book]
+title = "OXR Developer Guide"
+description = "A guide to reading, running, and understanding the OXR codebase, written for developers without a Python background."
+authors = ["OXR contributors"]
+language = "en"
+src = "src"
+
+[output.html]
+default-theme = "light"
+git-repository-url = "https://github.com/SoMarkAI/OXR"
+edit-url-template = "https://github.com/SoMarkAI/OXR/edit/main/docs/{path}"
+fold.enable = true
+fold.level = 1
