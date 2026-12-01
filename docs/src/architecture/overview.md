@@ -54,6 +54,12 @@ server/routes.py
           └─► pipeline/assembler.py       (pure, in-process logic)
 ```
 
+For the full byte-by-byte story of how a document becomes page images, how
+those images (and per-block crops) are packaged into HTTP requests to each
+model, and how each model's raw text answer is parsed back into structured
+`Block`s, see
+[Document → Images → Model → Parsed Result](./document-to-model-flow.md).
+
 ## Why this separation matters for reading the code
 
 If you're trying to answer "where does X happen?":

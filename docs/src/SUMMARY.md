@@ -16,6 +16,7 @@
 # Architecture
 
 - [System Overview](./architecture/overview.md)
+- [Document → Images → Model → Parsed Result](./architecture/document-to-model-flow.md)
 - [Anatomy of a Parse Request](./architecture/request-lifecycle.md)
 - [The Recognition Pipeline](./architecture/pipeline-stages.md)
 - [Module-by-Module Reference](./architecture/module-reference.md)

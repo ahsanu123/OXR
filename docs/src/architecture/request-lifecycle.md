@@ -6,6 +6,12 @@ follow the same pipeline; they just wrap it in a background task and a
 polling task-status store, `MemoryTaskStore` — see
 [Module-by-Module Reference](./module-reference.md).)
 
+> This page focuses on *control flow* (which function calls which, and when).
+> For the exact wire formats involved — how images are encoded, what the
+> model HTTP requests/responses look like, and how raw model text is parsed
+> back into a `Block` — see
+> [Document → Images → Model → Parsed Result](./document-to-model-flow.md).
+
 ## 1. HTTP layer: `oxr/server/routes.py`
 
 `parse_sync(...)` receives the multipart form fields (`file`, `api_key`,
