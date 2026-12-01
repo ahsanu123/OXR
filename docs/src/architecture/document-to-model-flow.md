@@ -291,3 +291,13 @@ dedupe passes → assemble_markdown() / serialize_final_blocks()
    ▼
 {"markdown": "...", "json": {"pages": [...]}}
 ```
+
+## Want to run this in Rust instead of Python?
+
+Everything on this page — rasterization, the layout-analysis call, the
+recognition-model call, and every postprocessor — has a dedicated Rust
+porting guide: see
+[Porting OXR to Rust](../porting-to-rust/overview.md), which walks through
+the real OXR-1.0 model internals (a Qwen3 text decoder fused with a
+SigLIP2-NaViT vision tower) and how to reproduce this same flow with
+`candle`, `clap`, and `axum`.

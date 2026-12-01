@@ -11,3 +11,5 @@ git-repository-url = "https://github.com/SoMarkAI/OXR"
 edit-url-template = "https://github.com/SoMarkAI/OXR/edit/main/docs/{path}"
 fold.enable = true
 fold.level = 1
+
+[output.pdf]

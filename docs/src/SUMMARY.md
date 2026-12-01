@@ -21,6 +21,17 @@
 - [The Recognition Pipeline](./architecture/pipeline-stages.md)
 - [Module-by-Module Reference](./architecture/module-reference.md)
 
+# Porting OXR to Rust
+
+- [Overview: Why Candle, Clap, and Axum](./porting-to-rust/overview.md)
+- [Crate Layout](./porting-to-rust/crate-layout.md)
+- [Fetching the Model](./porting-to-rust/fetching-weights.md)
+- [Preprocessing](./porting-to-rust/preprocessing.md)
+- [Model Port: Vision + Text + Fusion](./porting-to-rust/model-port.md)
+- [Postprocessing](./porting-to-rust/postprocessing.md)
+- [The `clap` CLI](./porting-to-rust/cli.md)
+- [The `axum` HTTP API](./porting-to-rust/http-api.md)
+
 # Appendix
 
 - [Tests & How to Read Them](./appendix/testing.md)
